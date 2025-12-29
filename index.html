@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Starbucks — Coffee & Menu</title>
+  <meta name="description" content="Sample Starbucks-style responsive page with realistic HTML and CSS">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="starbucks_realistic.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <div class="logo">SB</div>
+        <h1>Starbucks</h1>
+      </div>
+      <nav>
+        <a href="#menu">Menu</a>
+        <a href="#locations">Locations</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <div class="eyebrow">Seasonal Favorites</div>
+        <h2 id="hero-title">Warm up with our handcrafted beverages</h2>
+        <p>From classic espresso drinks to limited-time seasonal flavors — crafted with care. Browse our curated menu and enjoy responsibly sourced coffee.</p>
+        <div class="cta">
+          <button class="btn" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">View Menu</button>
+          <button class="btn secondary">Find a Store</button>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1200&auto=format&fit=crop" alt="coffee art">
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="section-header">
+        <h3>Our Menu</h3>
+        <div class="filters">
+          <select aria-label="Category filter">
+            <option>All</option>
+            <option>Hot</option>
+            <option>Cold</option>
+            <option>Food</option>
+          </select>
+          <input type="search" placeholder="Search menu" aria-label="Search menu">
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=1200&auto=format&fit=crop" alt="Caffe Latte">
+          <h4>Caffè Latte</h4>
+          <div class="meta">Rich espresso with steamed milk</div>
+          <div class="row">
+            <div class="price">$4.50</div>
+            <button class="btn">Add</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop" alt="Iced Coffee">
+          <h4>Iced Coffee</h4>
+          <div class="meta">Cold brewed for a smooth finish</div>
+          <div class="row">
+            <div class="price">$3.75</div>
+            <button class="btn">Add</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1526318472351-c75fcf070f5d?q=80&w=1200&auto=format&fit=crop" alt="Blueberry Muffin">
+          <h4>Blueberry Muffin</h4>
+          <div class="meta">Freshly baked pastry</div>
+          <div class="row">
+            <div class="price">$2.95</div>
+            <button class="btn">Add</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=1200&auto=format&fit=crop" alt="Cold Brew">
+          <h4>Cold Brew</h4>
+          <div class="meta">Slow-steeped, bold flavor</div>
+          <div class="row">
+            <div class="price">$4.25</div>
+            <button class="btn">Add</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h3>About Us</h3>
+      <p style="color:var(--muted);max-width:780px">We’re committed to ethically sourcing coffee and supporting the communities that grow it. Find out more about our beans, practices, and seasonal offerings.</p>
+    </section>
+
+    <section class="section" id="locations">
+      <h3>Locations</h3>
+      <p style="color:var(--muted)">Find your nearest store — open daily.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="nav">© 2025 Starbucks Coffee Company — Sample Demo</div>
+  </footer>
+
+  <script src="starbucks_realistic.js"></script>
+
+  </body>
+  </html>
